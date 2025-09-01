@@ -1,0 +1,120 @@
+body {
+  background: linear-gradient(90deg, #f0c9fc, #e7b8f3);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+.back-button {
+  background-color: #d1f0ff;
+  border: none;
+  border-radius: 50%;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #070c07;
+  margin-top: 60px;
+}
+
+.memories-border {
+  padding: 20px;
+  border: 5px solid #5ddb61; /* กรอบสีเขียวรอบ "Memories" */
+  background-color: rgba(74, 226, 112, 0.6); /* พื้นหลังโปร่งใส */
+  display: inline-block;
+  border-radius: 15px;
+  margin-top: 50px;
+}
+
+.photo-gallery {
+  display: flex;
+  justify-content: center; /* จัดเรียงรูปภาพให้อยู่กลางแนวนอน */
+  align-items: center; /* จัดเรียงรูปภาพให้อยู่กลางแนวตั้ง */
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.photo-card {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  padding: 10px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.photo-card::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: red;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* ✅ Responsive Design for tablets and mobile */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.5rem;
+  }
+
+  .photo-gallery {
+    justify-content: center;
+  }
+
+  .photo-card {
+    width: 150px;
+    height: 150px;
+  }
+
+  .photo-card::after {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .photo-gallery {
+    justify-content: space-evenly;
+  }
+
+  .photo-card {
+    width: 130px;
+    height: 130px;
+  }
+
+  .photo-card::after {
+    width: 18px;
+    height: 18px;
+  }
+}
+
